@@ -13,9 +13,11 @@ step 5:"git config"
     git config --global user.name "AARTHI157"
     git config --global user.mail "aarthishanthi571@gmail.com"
 ![Screenshot 2025-02-23 125322](https://github.com/user-attachments/assets/4ec3e81e-07c2-4437-ba8e-a4d1cc808b1c)
-
 step 6:"git commit"
 ![image](https://github.com/user-attachments/assets/fbbba4f1-dc8f-408b-bd7e-1cc0c8257005)
+step 6:"git log"
+![image](https://github.com/user-attachments/assets/72df5d0d-43fd-4286-972a-225a86c8f470)
+
 
 
 
