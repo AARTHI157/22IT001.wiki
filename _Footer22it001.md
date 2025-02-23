@@ -37,6 +37,10 @@ step 8:"git push -u orgin main"
 step 9:"sign in github for authentication"
 ![image](https://github.com/user-attachments/assets/a9096fb6-3c3a-4d2e-9336-f46825903098)
 
+step 10:"open the text file "
+![image](https://github.com/user-attachments/assets/aa466f1f-d182-4c67-b43a-f5ad7ee0ae25)
+
+
 
 
 
