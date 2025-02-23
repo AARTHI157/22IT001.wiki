@@ -8,3 +8,19 @@ Step 2:create a github account:
 username:AARTHI157
 step 3:"git init"
 ![Screenshot 2025-02-23 123658](https://github.com/user-attachments/assets/97aff584-1305-44a6-85a7-9f76a79b7872)
+step 4:"git add"
+
+![Screenshot 2025-02-23 124852](https://github.com/user-attachments/assets/10651dda-973e-4c9a-a2fe-1eaf2645eaf1)
+step 5:"git config"
+    git config --global user.name "AARTHI157"
+    git config --global user.mail "aarthishanthi571@gmail.com"
+![Screenshot 2025-02-23 125322](https://github.com/user-attachments/assets/4ec3e81e-07c2-4437-ba8e-a4d1cc808b1c)
+
+step 6:"git commit"
+![image](https://github.com/user-attachments/assets/fbbba4f1-dc8f-408b-bd7e-1cc0c8257005)
+
+
+
+
+
+
