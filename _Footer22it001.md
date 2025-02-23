@@ -17,6 +17,12 @@ step 6:"git commit"
 ![image](https://github.com/user-attachments/assets/fbbba4f1-dc8f-408b-bd7e-1cc0c8257005)
 step 6:"git log"
 ![image](https://github.com/user-attachments/assets/72df5d0d-43fd-4286-972a-225a86c8f470)
+step 7:"git branch"
+![image](https://github.com/user-attachments/assets/170ef9fa-04f2-4990-95b9-f24dfc7660d4)
+step 8:"git branch -M main"
+![image](https://github.com/user-attachments/assets/1d8bca08-708f-4f24-ba7e-36cab9253e73)
+
+
 
 
 
