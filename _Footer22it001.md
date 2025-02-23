@@ -21,6 +21,14 @@ step 7:"git branch"
 ![image](https://github.com/user-attachments/assets/170ef9fa-04f2-4990-95b9-f24dfc7660d4)
 step 8:"git branch -M main"
 ![image](https://github.com/user-attachments/assets/1d8bca08-708f-4f24-ba7e-36cab9253e73)
+step 8:"git push -u orgin main"
+![image](https://github.com/user-attachments/assets/fa36066b-a489-4be0-b7b3-ee5a0a138f60)
+step 9:"sign in github for authentication"
+![image](https://github.com/user-attachments/assets/a9096fb6-3c3a-4d2e-9336-f46825903098)
+
+
+
+
 
 
 
