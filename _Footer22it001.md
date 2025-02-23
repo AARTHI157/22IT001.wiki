@@ -6,3 +6,5 @@ git --version
 
 Step 2:create a github account:
 username:AARTHI157
+step 3:"git init"
+![Screenshot 2025-02-23 123658](https://github.com/user-attachments/assets/97aff584-1305-44a6-85a7-9f76a79b7872)
