@@ -40,6 +40,10 @@ step 9:"sign in github for authentication"
 step 10:"open the text file "
 ![image](https://github.com/user-attachments/assets/aa466f1f-d182-4c67-b43a-f5ad7ee0ae25)
 
+step 11:"docker version"
+![image](https://github.com/user-attachments/assets/eb90acb6-a931-41c6-9479-4ea135c0f088)
+
+
 
 
 
