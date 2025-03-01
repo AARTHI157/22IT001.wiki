@@ -54,6 +54,11 @@ step 22:docker run -d -p 1:80 docker/getting-started
 ![image](https://github.com/user-attachments/assets/4f7fcfb5-3448-4696-901c-995f89a64e01)
 step 23: run localhost:10
 ![image](https://github.com/user-attachments/assets/c3b0d03b-3f5d-435a-b077-743e1a6fc6a5)
+step 24: docker login
+![image](https://github.com/user-attachments/assets/d327b723-8b84-42fc-9a42-17402881aae2)
+step 25: docker logout
+![image](https://github.com/user-attachments/assets/3305cb25-9e31-4e9e-b799-58c40d467df8)
+
 
 
 
