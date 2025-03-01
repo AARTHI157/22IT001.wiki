@@ -58,6 +58,13 @@ step 24: docker login
 ![image](https://github.com/user-attachments/assets/d327b723-8b84-42fc-9a42-17402881aae2)
 step 25: docker logout
 ![image](https://github.com/user-attachments/assets/3305cb25-9e31-4e9e-b799-58c40d467df8)
+step 26: python code 
+![image](https://github.com/user-attachments/assets/53aa5261-4a04-49b4-ba8b-63ac74ab4457)
+step 27: hello world printed
+![image](https://github.com/user-attachments/assets/0e0cb7c9-2307-4a31-a9a5-bc77b4453a7f)
+step 28: getdetails printed
+![image](https://github.com/user-attachments/assets/111a0d4f-0ed7-40da-9237-5f556ba5db58)
+
 
 
 
