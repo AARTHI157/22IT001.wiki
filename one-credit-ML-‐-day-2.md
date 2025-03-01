@@ -44,6 +44,19 @@ step 18: docker ps
 ![image](https://github.com/user-attachments/assets/badd8b3f-a476-40f0-835f-4901d7d59ba9)
 step 19: docker ps -a
 ![image](https://github.com/user-attachments/assets/1bfe0d39-7aa5-4309-9d8f-ca7faef6251a)
+step 20: docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/59c322a7-2832-4004-b7f6-478e0335b9ad)
+step 21:docker run -d -p 80:80 docker/getting-started
+![image](https://github.com/user-attachments/assets/c134f306-3185-44e1-bdb8-b2a96f81a1a1)
+
+After changing the port number
+step 22:docker run -d -p 1:80 docker/getting-started
+![image](https://github.com/user-attachments/assets/4f7fcfb5-3448-4696-901c-995f89a64e01)
+step 23: run localhost:10
+![image](https://github.com/user-attachments/assets/c3b0d03b-3f5d-435a-b077-743e1a6fc6a5)
+
+
+
 
 
 
