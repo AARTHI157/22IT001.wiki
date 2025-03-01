@@ -22,5 +22,8 @@ step 7: docker images
 ![image](https://github.com/user-attachments/assets/b3bc02cc-fe67-4678-8dda-fa8988b13658)
 step 8: delete the docker image
 ![image](https://github.com/user-attachments/assets/4f7548fe-6ac6-4536-917f-d575bb6a753d)
+step 9: docker run hello-world
+![image](https://github.com/user-attachments/assets/ed98720d-a870-4a86-997a-5d68e1f48a2d)
+
 
 
