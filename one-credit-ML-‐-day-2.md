@@ -24,6 +24,39 @@ step 8: delete the docker image
 ![image](https://github.com/user-attachments/assets/4f7548fe-6ac6-4536-917f-d575bb6a753d)
 step 9: docker run hello-world
 ![image](https://github.com/user-attachments/assets/ed98720d-a870-4a86-997a-5d68e1f48a2d)
+step 10: docker container ls
+![image](https://github.com/user-attachments/assets/3badfc81-65af-4a8f-afaf-1c46b8729661)
+step 11: docker ps
+![image](https://github.com/user-attachments/assets/c267e0fc-7699-4ce5-9db6-a75a6dced954)
+step 12: docker ps -a
+![image](https://github.com/user-attachments/assets/7db44179-46a0-4061-a900-8b06115e60cb)
+step 13: run "docker rm b0a5fc7a2107'
+![image](https://github.com/user-attachments/assets/3b0a35fc-2174-4071-981f-6439083ef641)
+step 14: docker  pull docker/getting-started
+![image](https://github.com/user-attachments/assets/dcb5f13d-bf7b-4112-b49a-fe508858f3f6)
+step 15: docker image ls
+![image](https://github.com/user-attachments/assets/1ae2a56d-9ebc-43fe-8d65-3a5f000f3287)
+step 16: docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/50be9d8f-c484-4f40-90e1-02f737a4bb1f)
+step 17: docker run -d docker/getting-started
+![image](https://github.com/user-attachments/assets/d677f86c-2b8d-4501-b7ec-6e6cbac42bed)
+step 18: docker ps
+![image](https://github.com/user-attachments/assets/badd8b3f-a476-40f0-835f-4901d7d59ba9)
+step 19: docker ps -a
+![image](https://github.com/user-attachments/assets/1bfe0d39-7aa5-4309-9d8f-ca7faef6251a)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
