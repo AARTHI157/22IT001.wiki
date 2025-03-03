@@ -9,11 +9,17 @@ step 2:docker login
 step 3:docker push aarthi1015/22it001-docker
 ![image](https://github.com/user-attachments/assets/8998d37f-873c-44e0-b6e1-d714fc85d243)
 step 3:code for compose.yml file
-![image](https://github.com/user-attachments/assets/88fed8c1-8803-4286-9c8e-fa068e013326)
+![image](https://github.com/user-attachments/assets/06d2b631-860f-4b98-87ef-acaa819227a9)
 step 4:docker compose up
 ![image](https://github.com/user-attachments/assets/c92d02f7-f97d-4608-880d-3e257d2eddad)
 step 5:docker compose up -d
 ![image](https://github.com/user-attachments/assets/13566f1e-6d0b-4516-b5ec-45d02e62eaf3)
 step 6:running localhost
-![image](https://github.com/user-attachments/assets/62f9d135-0eed-40a0-9e19-8455d0420c36)
+![image](https://github.com/user-attachments/assets/d547cec5-5cd5-476b-918a-46b49be8e2cf)
+step 6 :docker image 
+![image](https://github.com/user-attachments/assets/b444051b-cb39-4f3c-81e5-eb38f0f2e9fd)
+step 6:docker container is running
+![image](https://github.com/user-attachments/assets/f34954b5-a505-440b-abc9-f5d248bdbc08)
+
+
 
